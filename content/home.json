@@ -1,0 +1,50 @@
+{
+  "_comment": "Conteúdo real extraído de dubaipropinturas.com.br — base para otimizações do pipeline SEO",
+  "meta_title": "Dubai Pro Pinturas - Pintura Predial de Alto Padrão, Luxo e Ultraluxo",
+  "meta_title_length": 67,
+  "meta_title_note": "67 chars — levemente acima do ideal (50-60). Sugestão: reduzir para incluir keyword principal mais cedo.",
+  "meta_description": "A Dubai é referência nacional em pintura predial para patrimônios de alto valor, resultado impecável e valorização patrimonial garantida.",
+  "meta_description_length": 137,
+  "h1": "AUSENTE",
+  "h1_note": "CRÍTICO — nenhum H1 na homepage. Pipeline deve sugerir H1 na próxima rodada.",
+  "h1_suggested": "Pintura Predial de Alto Padrão em São Paulo | Dubai Pro Pinturas",
+  "h2_main": "Do Diagnóstico Técnico à Entrega Final da Pintura predial",
+  "h2_about": "Sobre a Dubai Pro Pinturas",
+  "h2_services": "Como funciona",
+  "h2_blog_section": "Fique por dentro das nossas novidades",
+  "h2_testimonials": "O que nossos clientes dizem",
+  "cta_primary": "Solicitar Orçamento Técnico",
+  "cta_secondary": "Nossos Cases",
+  "word_count": 14628,
+  "canonical": "https://dubaipropinturas.com.br/",
+  "og_title": "Dubai Pro Pinturas - Pintura Predial de Alto Padrão, Luxo e Ultraluxo",
+  "og_description": "A Dubai é referência nacional em pintura predial para patrimônios de alto valor, resultado impecável e valorização patrimonial garantida.",
+  "internal_pages": [
+    "pintura-predial-de-luxo",
+    "sobre",
+    "cases",
+    "blog",
+    "servicos",
+    "contato",
+    "orcamento"
+  ],
+  "blog_posts_detected": [
+    "blog/manual-sindico-15-perguntas-empresa-pintura",
+    "blog/proposta-mais-barata-pintura-predial-risco",
+    "blog/como-comparar-orcamentos-pintura-predial"
+  ],
+  "seo_audit_date": "2026-04-17",
+  "seo_issues": [
+    "CRÍTICO: H1 ausente na homepage",
+    "MÉDIO: Title com 67 chars — recomendado reduzir para 55-60 com keyword no início",
+    "BAIXO: Meta keywords não preenchida (baixo impacto atual no Google)"
+  ],
+  "seo_strengths": [
+    "Word count excelente: 14.628 palavras (mais que Ritelle Fachadas, líder dos concorrentes)",
+    "Meta description bem escrita, 137 chars, com proposta de valor clara",
+    "OG tags configuradas",
+    "Canonical correto",
+    "Blog com posts pilares para síndicos — estratégia de conteúdo sólida",
+    "Página exclusiva de luxo/ultraluxo — diferencial único no mercado"
+  ]
+}

@@ -1,0 +1,43 @@
+name: SEO Analysis & Content Optimization
+
+on:
+  schedule:
+    - cron: '0 4 * * 1'   # Segunda-feira 08h00 Dubai (UTC+4 = 04h UTC)
+    - cron: '0 4 * * 4'   # Quinta-feira  08h00 Dubai
+  workflow_dispatch:        # Permite rodar manualmente a qualquer momento
+
+jobs:
+  seo-analysis:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repositório
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+
+      - name: Instalar dependências
+        run: |
+          pip install requests beautifulsoup4 anthropic \
+                      google-auth google-api-python-client \
+                      pandas python-dotenv PyGithub lxml
+
+      - name: Rodar análise de concorrência
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SERP_API_KEY: ${{ secrets.SERP_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: |
+          python seo/scripts/analyze.py
+
+      - name: Upload relatório como artefato
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: seo-report-${{ github.run_number }}
+          path: seo/reports/latest/
+          retention-days: 90

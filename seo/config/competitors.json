@@ -1,0 +1,381 @@
+{
+  "our_site": "https://dubaipropinturas.com.br",
+  "analysis_notes": "Concorrentes do mercado brasileiro de pintura predial/fachadas, ordenados por prioridade. Analisados em abril/2026.",
+  "competitors": [
+    {
+      "priority": 1,
+      "name": "REVO - Pintura de Alto Padrão",
+      "url": "https://pinturadealtopadrao.com.br",
+      "focus": "Pintura predial e alto padrão em SP (Moema, Morumbi, Alphaville)",
+      "homepage_insights": {
+        "title": "Empresa de Pintura Predial, Empresa Especialista em Pintura Predial, Pintura de Alto Padrão em São Paulo",
+        "meta_description": "Empresa Especialista em Pintura Predial, Empresa de Pintura Predial, Pintura e Alto Padrão no Morumbi, Pintura de Alto Padrão no Alphaville",
+        "h1": [],
+        "h2": [
+          "REVO - PINTURA PREDIAL E PINTURA DE ALTO PADRÃO",
+          "SOBRE A REVO - PINTURA PREDIAL E PINTURA DE ALTO PADRÃO",
+          "SOBRE NOSSA REPUTAÇÃO",
+          "OPINIÃO DOS CLIENTES",
+          "Números da REVO"
+        ],
+        "word_count": 1845
+      },
+      "pages_to_monitor": [
+        "/",
+        "/sobre-a-revo/",
+        "/contato/"
+      ]
+    },
+    {
+      "priority": 2,
+      "name": "Trade Pinturas Predial",
+      "url": "https://tradepinturapredial.com.br",
+      "focus": "Pintura predial SP/ABC, especialidade prédios 12+ andares",
+      "homepage_insights": {
+        "title": "Início » Trade Pinturas",
+        "meta_description": "Empresa de pintura predial em São Paulo, ABC e região especializada em prédios e condomínios com mais de 12 andares. Conheça a Trade!",
+        "h1": ["Especialistas em Pintura Predial"],
+        "h2": [
+          "O que oferecemos para seu condomínio",
+          "Pintura predial de A a Z",
+          "Valor do metro quadrado em pintura predial",
+          "Pintura Predial Sem Dor de Cabeça",
+          "Contato"
+        ],
+        "word_count": 763
+      },
+      "pages_to_monitor": [
+        "/",
+        "/quem-somos/",
+        "/servicos/",
+        "/pintura-predial/",
+        "/restauracao-de-fachadas/"
+      ]
+    },
+    {
+      "priority": 3,
+      "name": "Spectro Pinturas",
+      "url": "https://spectropinturas.com.br",
+      "focus": "Pintura predial e industrial 30+ anos, SP/ABC, certificada NR-35",
+      "homepage_insights": {
+        "title": "Pintura Predial e Industrial | 30+ anos em São Paulo – Spectro",
+        "meta_description": "Há mais de 30 anos oferecendo pintura predial e industrial no ABC e São Paulo. Soluções completas com segurança, NR-35, qualidade e garantia.",
+        "h1": [
+          "Pintura predial e industrial com segurança, garantia e Excelência",
+          "Spectro Pinturas: A Sua Empresa de Pintura Predial em São Paulo"
+        ],
+        "h2": [
+          "PINTURA PREDIAL",
+          "PINTURA INDUSTRIAL",
+          "SOBRE NÓS",
+          "Qualidade e confiança"
+        ],
+        "word_count": 1619
+      },
+      "pages_to_monitor": [
+        "/",
+        "/institucional/",
+        "/obras-realizadas/",
+        "/orcamento/",
+        "/restauracao-e-pintura-de-fachada/"
+      ]
+    },
+    {
+      "priority": 4,
+      "name": "Marfan Empreendimentos",
+      "url": "https://marfanempreendimentos.com.br",
+      "focus": "Restauração predial, revitalização de edifícios comerciais e residenciais SP",
+      "homepage_insights": {
+        "title": "Marfan Empreendimentos - Revitalize Seu Prédio",
+        "meta_description": "Empresa especializada em restauração predial, oferecendo serviços de revitalização e renovação para edifícios comerciais e residenciais de São Paulo.",
+        "h1": ["da sua fachada pode ser agora"],
+        "h2": [
+          "Por que a Marfan é diferente?",
+          "Últimas do nosso Blog"
+        ],
+        "word_count": 433
+      },
+      "pages_to_monitor": [
+        "/",
+        "/quem-somos/",
+        "/servicos/",
+        "/contato/",
+        "/blog/"
+      ]
+    },
+    {
+      "priority": 5,
+      "name": "LCI Pinturas",
+      "url": "https://lcipinturas.com.br",
+      "focus": "Pintura predial, residencial e comercial SP, 20+ anos, médio/grande porte",
+      "homepage_insights": {
+        "title": "Empresa de Pinturas em São Paulo, Empresa de Pintura Predial, Residencial",
+        "meta_description": "Lci Empresa de Pintura Predial. Nossa empresa de pintura tem mais de 20 anos de experiência em pinturas prediais, pinturas residenciais e pinturas comerciais",
+        "h1": ["EMPRESA DE PINTURA PREDIAL CONDOMINIOS, RESIDENCIAL, COMERCIAL"],
+        "h2": [
+          "Referência em Pintura Predial - São Paulo!",
+          "SOLUÇÕES EM PINTURA INDUSTRIAL EM SÃO PAULO",
+          "SERVIÇOS DE PINTURA DE FACHADAS EM SÃO PAULO"
+        ],
+        "word_count": 1583
+      },
+      "pages_to_monitor": [
+        "/",
+        "/empresa/",
+        "/pintura-de-edificios-e-fachadas/",
+        "/restauracao-de-fachadas-2/",
+        "/impermeabilizacao/"
+      ]
+    },
+    {
+      "priority": 6,
+      "name": "Alpha Reis Pinturas",
+      "url": "https://alphareispinturas.com.br",
+      "focus": "Pintura para condomínios, síndicos e administradoras, foco em segurança",
+      "homepage_insights": {
+        "title": "HOME - Alpha Reis Pinturas",
+        "meta_description": "Descubra soluções completas de pintura para condomínios que combinam estética, durabilidade e segurança. Atendemos síndicos e administradoras.",
+        "h1": [],
+        "h2": [
+          "A ESCOLHA CERTA COM SEGURANÇA",
+          "SOBRE NÓS",
+          "PERGUNTAS FREQUENTES"
+        ],
+        "word_count": 655
+      },
+      "pages_to_monitor": [
+        "/",
+        "/sobre/",
+        "/servicos/",
+        "/portfolio-alpha-reis-pinturas-prediais/",
+        "/visita-tecnica/"
+      ]
+    },
+    {
+      "priority": 7,
+      "name": "Grupo Milano",
+      "url": "https://grupomilano.com.br",
+      "focus": "Engenharia civil e paisagismo, fundado 1976, construção/manutenção/reforma",
+      "homepage_insights": {
+        "title": "Grupo Milano - Engenharia Civil e Paisagismo - Home",
+        "meta_description": "Fundado em 1976, o Grupo Milano é uma empresa de engenharia civil com vasta experiência construção, manutenção e reforma de comércios, industrias e residências.",
+        "h1": ["Grupo Milano"],
+        "h2": [
+          "Equipe Especializada:",
+          "Vantagens em contratar o Grupo Milano:",
+          "Soluções de Engenharia Planejadas para Você."
+        ],
+        "word_count": 608
+      },
+      "pages_to_monitor": [
+        "/",
+        "/grupo-milano/o-grupo-milano",
+        "/grupo-milano/obras-realizadas",
+        "/manutencoes/manutencao-predial",
+        "/reformas/reforma-comercial"
+      ]
+    },
+    {
+      "priority": 8,
+      "name": "Relux Pinturas",
+      "url": "https://reluxpinturas.com.br",
+      "focus": "Pintura predial SP — meta description ausente (oportunidade de diferenciação)",
+      "homepage_insights": {
+        "title": "Empresa de Pintura Predial Relux (11) 3972-2584",
+        "meta_description": "",
+        "h1": [],
+        "h2": ["Sobre a Relux"],
+        "word_count": 1392
+      },
+      "pages_to_monitor": [
+        "/",
+        "/sobre/",
+        "/servicos/",
+        "/portfolio/",
+        "/contato/"
+      ]
+    },
+    {
+      "priority": 9,
+      "name": "Viana e Costa - Pintura Predial",
+      "url": "https://empresapinturapredial.com.br",
+      "focus": "Pintura predial SP, restauração de fachada, URL com keyword exata",
+      "homepage_insights": {
+        "title": "Empresa de Pintura Predial em São Paulo",
+        "meta_description": "Serviços profissionais de pintura predial em São Paulo com qualidade, segurança e agilidade. Restauração de fachada predial em SP. Faça agora um orçamento.",
+        "h1": ["Empresa de pintura predial em São Paulo"],
+        "h2": [
+          "Viana e Costa - pintura predial São Paulo",
+          "Qualidade",
+          "Compromisso",
+          "Ética",
+          "Segurança",
+          "Pintura Predial Especializada"
+        ],
+        "word_count": 1575
+      },
+      "pages_to_monitor": [
+        "/",
+        "/#sobre",
+        "/#portfolio",
+        "/#contato"
+      ]
+    },
+    {
+      "priority": 10,
+      "name": "Porte Pinturas",
+      "url": "https://portepinturas.com.br",
+      "focus": "Inacessível — site suspenso em abril/2026",
+      "homepage_insights": {
+        "error": "Site suspenso (redireciona para mpitemporario.com.br/suspenso/)"
+      },
+      "pages_to_monitor": ["/"]
+    },
+    {
+      "priority": 11,
+      "name": "Max New",
+      "url": "https://maxnew.com.br",
+      "focus": "Restauração e pintura de fachadas SP, materiais premium",
+      "homepage_insights": {
+        "title": "Empresa de Pintura e Restauração de Fachadas | Max New",
+        "meta_description": "Restauração e pintura de fachadas em São Paulo com materiais premium e garantia de qualidade. Valorizamos seu patrimônio com excelência e segurança.",
+        "h1": [
+          "A melhor solução para o seu condomínio!",
+          "Nossos serviços!"
+        ],
+        "h2": [
+          "Quem é a Max New?",
+          "Manutenções Rápidas",
+          "Reparos em altura",
+          "Conheça nosso portifólio"
+        ],
+        "word_count": 399
+      },
+      "pages_to_monitor": ["/"]
+    },
+    {
+      "priority": 12,
+      "name": "VIP Pinturas",
+      "url": "https://vippinturas.net",
+      "focus": "Inacessível — ERR_CONNECTION_REFUSED em abril/2026",
+      "homepage_insights": {
+        "error": "Site fora do ar (ERR_CONNECTION_REFUSED)"
+      },
+      "pages_to_monitor": ["/"]
+    },
+    {
+      "priority": 13,
+      "name": "TEMAC Engenharia",
+      "url": "https://temac.eng.br",
+      "focus": "Restauração e reforma de fachada predial SP, obras completas",
+      "homepage_insights": {
+        "title": "Restauração e Reforma de Fachada Predial em São Paulo | TEMAC Engenharia",
+        "meta_description": "Solidez e experiência em reformas prediais completas. Qualidade garantida!",
+        "h1": ["RESTAURAÇÃO E REFORMA DE FACHADA PREDIAL EM SÃO PAULO"],
+        "h2": [
+          "O CUIDADO QUE SEU PRÉDIO MERECE. A SOLUÇÃO QUE VOCÊ PROCURA.",
+          "RESTAURAÇÃO E REFORMA COMPLETA DE FACHADA PREDIAL",
+          "PORTIFÓLIO DE OBRAS"
+        ],
+        "word_count": 612
+      },
+      "pages_to_monitor": [
+        "/",
+        "/revitalizacao-pintura-predial",
+        "/restauracao-reforma-fachada-predial",
+        "/obras",
+        "/contato"
+      ]
+    },
+    {
+      "priority": 14,
+      "name": "Restaurar Engenharia",
+      "url": "https://restaurar.eng.br",
+      "focus": "Reforma de condomínios desde 1991, 1000+ edifícios, diversidade de serviços",
+      "homepage_insights": {
+        "title": "Reformas de Condomínios, Manutenção de condomínios, Serviços de pintura predial | Restaurar",
+        "meta_description": "Somos uma empresa de engenharia, especializada no setor de reforma de condomínios, sediada em São Paulo, realizando desde 1991 obras em mais de 1.000 edifícios.",
+        "h1": ["Construção de Guaritas"],
+        "h2": [
+          "Revitalização de Fachadas",
+          "Impermeabilização de Lajes",
+          "Pintura de Fachada",
+          "Recuperação Estrutural",
+          "Restauração de Fachada",
+          "Retrofit de Fachada"
+        ],
+        "word_count": 486
+      },
+      "pages_to_monitor": [
+        "/",
+        "/quem-somos",
+        "/projetos",
+        "/contato"
+      ]
+    },
+    {
+      "priority": 15,
+      "name": "Ritelle Fachadas",
+      "url": "https://ritellefachadas.com.br",
+      "focus": "Restauração e pintura de fachadas — maior volume de conteúdo (13.790 palavras!)",
+      "homepage_insights": {
+        "title": "Restauração e Pintura de Fachadas - Ritelle Fachadas",
+        "meta_description": "Lavagem de Fachadas - Restauração e Pintura - Reposição e rejuntamento de pastilha predial",
+        "h1": ["Restauração e Pintura de Fachadas"],
+        "h2": [
+          "Nossos Diferenciais",
+          "Conheça a Ritelle",
+          "Serviços"
+        ],
+        "word_count": 13790,
+        "note": "ATENÇÃO: 13.790 palavras — estratégia de conteúdo agressiva. Monitorar de perto."
+      },
+      "pages_to_monitor": [
+        "/",
+        "/quem-somos",
+        "/servicos",
+        "/galeria",
+        "/pintura-predial",
+        "/revitalizacao-de-fachadas"
+      ]
+    },
+    {
+      "priority": 16,
+      "name": "Capital Fachadas",
+      "url": "https://capitalfachadas.com.br",
+      "focus": "Manutenção e reforma de fachadas prediais SP — site sem H1/H2, oportunidade",
+      "homepage_insights": {
+        "title": "Capital Fachadas | Manutenção e Reforma de Fachadas Prediais em São Paulo",
+        "meta_description": "A Capital Fachadas é especialista em manutenção preventiva e corretiva de fachadas prediais e condomínios em São Paulo. Pintura predial, restauração de pastilhas, texturas, retrofit, selagem de juntas, impermeabilização. Orçamento sem compromisso!",
+        "h1": [],
+        "h2": [],
+        "word_count": 522,
+        "note": "Sem H1 e H2 detectados — pode ser site baseado em imagens."
+      },
+      "pages_to_monitor": [
+        "/",
+        "/empresa-pintura-predial-sp.html",
+        "/restauracao-pastilhas-sp.html",
+        "/restauracao-fachadas-sp.html",
+        "/reforma-predial-sp.html"
+      ]
+    }
+  ],
+  "competitive_insights": {
+    "word_count_benchmark": {
+      "lowest": 399,
+      "highest": 13790,
+      "average": 850,
+      "leader": "Ritelle Fachadas (13.790 palavras — estratégia de conteúdo agressiva)"
+    },
+    "missing_meta_descriptions": ["Relux Pinturas"],
+    "sites_offline": ["Porte Pinturas", "VIP Pinturas"],
+    "opportunities_vs_competitors": [
+      "7 de 14 sites ativos têm H1 ausente ou fraco — oportunidade de destacar com H1 otimizado",
+      "Maioria foca em 'São Paulo' — abertura para keywords de bairros premium e alto padrão",
+      "Poucos têm blog ativo — conteúdo regular é diferencial claro",
+      "Meta descriptions genéricas na maioria — copywriting premium é diferencial imediato",
+      "Ritelle Fachadas domina conteúdo (13k palavras) — prioridade máxima para monitorar"
+    ]
+  }
+}
